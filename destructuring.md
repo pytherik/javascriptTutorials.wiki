@@ -1,4 +1,4 @@
-# Array destructuring
+## Array destructuring
 
 > Komplexe Datenstrukturen wie Objekte in kleineren Strukturen  
 > wie einfachen Variablen nutzbar machen
@@ -15,7 +15,7 @@ gleiches Resultat mit destructuring:
 const [a, b, c] = arr;
 ```
 
-### Destructuring von Objekten
+## Destructuring von Objekten
 
 ```js
 const restaurant = {
