@@ -99,5 +99,6 @@ const obj = { a: 23, b: 42 };
 ## Nested Objects
 
 ```js
-const { fr } = openingHours; // {von: 12, bis: 24} (funktioniert wirklich!)
+const { fr } = restaurant.openingHours; // {von: 12, bis: 24} 
+```
 
