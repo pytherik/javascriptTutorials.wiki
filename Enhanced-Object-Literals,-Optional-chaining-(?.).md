@@ -54,3 +54,20 @@ console.log(myCafe.openingHours?.mi?.von); // mehrere möglich
 ```
 nur wenn die dem Fragezeichen voranstehende Eigenschaft vorhanden ist,   
 wird auf die folgende zugegriffen. Sonst wird sofort undefined zurückgegeben. 
+
+### Looping Beispiel mit Variablen properties
+
+```js
+const days = ['mo', 'di', 'mi', 'do', 'fr', 'sa', 'so'];
+
+days.forEach(day => {
+  const open = String(myCafe.openingHours[day]?.von); // muss string sein wegen 0!
+  console.log(`${day} geöffnet ab ${open} Uhr`);
+})
+
+```
+### optional chaining bei Methoden
+
+```js
+console.log(myCafe.getMoBisFr?.('mo') ?? 'Die Methode gibt es nicht');
+```
