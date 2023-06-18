@@ -29,8 +29,8 @@ const myCafe =
   name: 'Erik\'s Café',
   location: 'JWD',
   openingHours,                 // vor ES6 firstObj: firstObj
-  getMoBisFr() {                // getMoBisFr: function(){...}
-    return this.openingHours.mo;
+  getMoBisFr(day) {                // getMoBisFr: function(){...}
+    return this.openingHours[day];
   }
 };
 ```
@@ -49,6 +49,8 @@ if (myCafe.openingHours && myCafe.openingHours.mi) {
 // mit optional chaining: anstelle eines Fehlers wird undefined ausgegeben
 
 console.log(myCafe.openingHours.mi?.von);
+
+console.log(myCafe.openingHours?.mi?.von); // mehrere möglich
 ```
 nur wenn die dem Fragezeichen voranstehende Eigenschaft vorhanden ist,   
 wird auf die folgende zugegriffen. Sonst wird sofort undefined zurückgegeben. 
