@@ -32,4 +32,15 @@ const [first, second] = restaurant.categories;     // holt Deutsch und Hausmanns
 const [, , third, fourth] = restaurant.categories; // holt Fleisch und eigener Stall
 const [meal, dessrt] = restaurant.order(2, 0);     // holt Wurstsalat und schlimme Augenwurst
 ```
+Verschachteltes, nested destructuring
 
+```js
+const nested = [2, 4, [5, 6]];
+const [i, , j] = nested;       // ergibt 2 und [5, 6]
+
+const [i, , [j, k]] = nested   // ergibt 2 5 6
+```
+Default Values
+```js
+const [i=1, j=1, k=1] = [8]    // ergibt 8 1 1
+```
