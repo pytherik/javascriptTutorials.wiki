@@ -26,6 +26,7 @@ const eletters = [...e];                   // wird ['e', 'r', 'i', 'k']
 ### Verwendung in Funktionen
 
 ```js
+// ...args ist ein rest pattern. Einzelne Values werden zu einem Array
 function add(...args) {
   let res = 0;
   args.forEach(arg => {
@@ -61,5 +62,21 @@ console.log(restaurant.name, newRestaurant.name);
 
 Zur Henkersmahlzeit Zum Hackebeil
 ```
+# Rest Pattern
+Wenn der ...operator auf der rechten Seite einer Zuweisung steht, heisst er  
+SPREAD. Array wird ENTpackt.
+```js
+const arr = [1, 2, ...[3, 4]]; // wird [1, 2, 3, 4]
+```
+REST auf der linken Seite stehend PACKT die REST-Werte in ein Array.
+```js
+const [a, b, ...others] = [1,2,3,4]; // wird 1, 2, [3, 4]
+```
+Beide zusammen kann man auch gebrauchen
+```js
+const names = ['Erik', 'Grobi', 'Hansi'];
+const ages = [53, 64, 39];
 
+const [nr1, ,nr3, ...andere] = [...names, ...ages]; // Erik Hansi [53, 64, 39];
+```
 
