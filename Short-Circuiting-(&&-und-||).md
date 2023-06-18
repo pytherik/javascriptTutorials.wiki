@@ -22,4 +22,5 @@ ja && console.log('ja');
 
 yes || console.log('yes'); // yes ja yes
 ```
+Sollte so nicht unbedingt verwendet werden, da es den Code unverständlicher macht.
 
