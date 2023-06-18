@@ -19,7 +19,7 @@ for(const item of menu.entries()) {
 [6, 'Wein']
 ```
 
-### Destructuring .entries in der for of Schleife
+### Destructuring .entries() in der for of Schleife
 ```js
 for(const [idx, item] of menu.entries()) {
   console.log(`${idx + 1}: ${item}`);
