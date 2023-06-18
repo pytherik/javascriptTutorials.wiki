@@ -15,7 +15,7 @@ gleiches Resultat mit destructuring:
 const [a, b, c] = arr;
 ```
 
-## Destructuring von Objekten
+## Destructuring von Arrays aus Objekten
 
 ```js
 const restaurant = {
