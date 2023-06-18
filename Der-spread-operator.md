@@ -37,6 +37,20 @@ const values = [1, 2, 3, 4];
 const result = add(...values); // kommt 10 raus!
 ```
 ### Verwendung mit Objekten
+```js
+const restaurant = {
+  name: 'Zur Henkersmahlzeit',
+  location: 'Schmutzgasse 13, Stragele, Baden-Würggemberg',
+  categories: ['Deutsch', 'Hausmannskost', 'Fleisch', 'Eigener Stall'],
+  lastMeal: ['Blutwurst', 'Pellkartoffeln', 'Wurstsalat', 'Altbier'],
+  dessert: ['schlimme Augenwurst', 'kalter Hund', 'falscher Hase'],
+  order: function(lastMealIdx, dessertIdx) {
+    return [this.lastMeal[lastMealIdx], this.dessert[dessertIdx]];
+  }
+}
 
+const newRestaurant = { foundedIn: 1970, ...restaurant, founder: 'Erik' };
+console.log(newRestaurant);
+```
 
 
