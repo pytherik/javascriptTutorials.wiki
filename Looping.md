@@ -38,7 +38,7 @@ for(const [idx, item] of menu.entries()) {
 Einbinden von vorher definierten Objekten in ein anderes Objekt 
 und vereinfachte Schreibweise von Funktionen in ES6:
 ```js
-const firstObj = 
+const openingHours = 
 {
   moBisFr: {
   von: 10,
@@ -50,13 +50,13 @@ const firstObj =
    }
 }
 
-const secondObj = 
+const myCafe = 
 {
   name: 'Erik\'s Café',
   location: 'JWD',
-  firstObj,                     // vor ES6 firstObj: firstObj
+  openingHours,                 // vor ES6 firstObj: firstObj
   getMoBisFr() {                // getMoBisFr: function(){...}
-    return this.firstObj.moBisFr
+    return this.openingHours.moBisFr
   }
 };
 ```
