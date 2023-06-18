@@ -26,6 +26,7 @@ const restaurant = {
   dessert: ['schlimme Augenwurst', 'kalter Hund', 'falscher Hase'],
   order: function(lastMealIdx, dessertIdx) {
     return [this.lastMeal[lastMealIdx], this.dessert[dessertIdx]];
+  }
 };
 
 const [first, second] = restaurant.categories;     // holt Deutsch und Hausmannskost
@@ -69,6 +70,7 @@ const restaurant = {
     },
   order: function(lastMealIdx, dessertIdx) {
   return [this.lastMeal[lastMealIdx], this.dessert[dessertIdx]];
+  }
 };
 
 const { name, openingHours, categories } = restaurant;
