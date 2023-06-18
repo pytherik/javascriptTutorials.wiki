@@ -51,6 +51,15 @@ const restaurant = {
 
 const newRestaurant = { foundedIn: 1970, ...restaurant, founder: 'Erik' };
 console.log(newRestaurant);
+
+foundedIn: 1970, name: 'Zur Henkersmahlzeit', location: 'Schmutzgasse 13, Stragele, Baden-Würggemberg', categories: Array(4), lastMeal: Array(4), …}
+```
+diese Kopie ist ein neues Objekt!
+```js
+newRestaurant.name = 'Zum Hackebeil';
+console.log(restaurant.name, newRestaurant.name);
+
+Zur Henkersmahlzeit Zum Hackebeil
 ```
 
 
