@@ -36,7 +36,9 @@ for(const [idx, item] of menu.entries()) {
 # Indirektes Iterieren über Objekte
 
 Um über Objekte iterieren zu können muss man einzeln auf die Keys und Values
-zugreifen. Am Beispiel:
+zugreifen. 
+
+### Key, Values, entries()
 ```js
 const openingHours = 
 {
@@ -86,7 +88,7 @@ for (const day of properties) {
 
 console.log(openTxt); // Ausgabe: 'Wir haben 4 Tage die Woche geöffnet: mo, di, sa, so, '
 
-for (val of values) {
+for (const val of values) {
     console.log(val.von);
 }  // Ausgabe: 10
    //          12
@@ -96,7 +98,7 @@ for (val of values) {
 ```
 Gleichzeitig Keys und Values in einer Variablen speichern:
 ```js
-const entries = Object.entries(openingHours);
+const entries = Object.entries(myCafe.openingHours);
 
 console.log(entries);
 /* Ausgabe:
@@ -114,4 +116,13 @@ length: 2
 .
 .
 usw. */
+
+for(const [key, {von, bis}] of entries) {
+  console.log(`Am ${key} geöffnet von ${von} bis ${bis}`);
+}
+/* Ausgabe
+Am mo geöffnet von 10 bis 20
+looping objects:36 Am di geöffnet von 12 bis 19
+looping objects:36 Am sa ...
+*/ 
 ```
