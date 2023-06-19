@@ -33,3 +33,64 @@ for(const [idx, item] of menu.entries()) {
 6: Bier
 7: Wein
 ```
+# Indirektes Iterieren über Objekte
+
+Um über Objekte iterieren zu können muss man einzeln auf die Keys und Values
+zugreifen. Am Beispiel:
+```js
+const openingHours = 
+{
+  mo: {
+  von: 10,
+  bis: 20
+  },
+  di: {
+  von: 12,
+  bis: 19
+   },
+  sa: {
+  von: 10,
+  bis: 24
+  },
+  so: {
+  von: 0,
+  bis: 12
+   }
+
+}
+
+const myCafe = 
+{
+  name: 'Erik\'s Café',
+  location: 'JWD',
+  openingHours,                 // vor ES6 firstObj: firstObj
+  getMoBisFr(day) {                // getMoBisFr: function(){...}
+    return this.openingHours[day];
+  }
+};
+
+const properties = Object.keys(openingHours);
+console.log(properties);  // Ausgabe:  ['mo', 'di', 'sa', 'so']
+
+const values = Object.values(openingHours);
+
+console.log(values); // Ausgabe: 0: {von: 10, bis: 20}
+                     //          1: {von: 12, bis: 19}
+                     //          2: {von: 10, bis: 24}
+                     //          3: {von: 0, bis: 12}
+
+let openTxt = `Wir haben ${properties.length} Tage die Woche geöffnet: `;
+for (const day of properties) {
+    openStr += `${day}, `;
+}
+
+console.log(openTxt); // Ausgabe: 'Wir haben 4 Tage die Woche geöffnet: mo, di, sa, so, '
+
+for (val of values) {
+    console.log(val.von);
+}  // Ausgabe: 10
+   //          12
+   //          10
+   //          0
+
+```
