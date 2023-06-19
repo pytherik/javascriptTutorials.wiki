@@ -94,3 +94,24 @@ for (val of values) {
    //          0
 
 ```
+Gleichzeitig Keys und Values in einer Variablen speichern:
+```js
+const entries = Object.entries(openingHours);
+
+console.log(entries);
+/* Ausgabe:
+(4) [Array(2), Array(2), Array(2), Array(2)]
+0: Array(2)
+0: "mo"
+1: {von: 10, bis: 20}
+length: 2
+[[Prototype]]: Array(0)
+1: Array(2)
+0: "di"
+1: {von: 12, bis: 19}
+length: 2
+[[Prototype]]: Array(0)
+.
+.
+usw. */
+```
