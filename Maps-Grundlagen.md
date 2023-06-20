@@ -99,3 +99,23 @@ erzeugt, kann diese als Map konvertiert werden:
 ```js
 const hoursMap = new Map(Object.entries(openingHours));
 ```
+Map sind anders als Objekte direkt iterierbar:
+```js
+for (const[key, value] of question) {
+    if (typeof key === 'number') {  // gibt nur die Antworten aus
+    console.log(key, value)    
+    } 
+}
+const answer = prompt('Deine Antwort: ');
+if(Number(answer) === question.get('correct')) {
+    alert(question.get(true));
+} else {
+    alert(question.get(false));
+}
+```
+### Map in Array convertieren
+
+```js
+const questArr = [...question];
+console.log(questArr);
+```
