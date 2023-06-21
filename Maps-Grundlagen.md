@@ -10,7 +10,7 @@ console.log(myCafe.set(2, 'Paris, France')); // gibt die gesamte Map aus
 Es können mehrere key => value Paare aneinander gekettet werden:
 ```js
 myCafe
-  .set('categories', ['Kaffee', 'Bier', 'schnarch', 'ächz', 'stöhn']
+  .set('categories', ['Kaffee', 'Bier', 'schnarch', 'ächz', 'stöhn'])
   .set('open', 6)
   .set('close', 24)
   .set(true, 'Wir ächzen noch')
@@ -43,7 +43,7 @@ console.log(myCafe.get(time >= myCafe.get('open') && time <= myCafe.get('close')
 ```
 Wie bei Sets gibt es auch die Methoden .has und .delete:
 ```js
-console.log(myCafe.has('categories'); // true
+console.log(myCafe.has('categories')); // true
 myCafe.delete(2);                     // Eintrag 2 mit Paris wurde gelöscht
 
 myCafe.size;                          // 7, alle key => value Paare
