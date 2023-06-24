@@ -1,6 +1,6 @@
 ## Enhanced Object Literals
 
-Einbinden von vorher definierten Objekten in ein anderes Objekt 
+Einbinden von vorher definierten Objekten in ein anderes Objekt  
 und vereinfachte Schreibweise von Funktionen in ES6:
 ```js
 const openingHours = 
