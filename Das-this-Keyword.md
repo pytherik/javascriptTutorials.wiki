@@ -8,7 +8,8 @@
 - in Methoden
   this = das Objekt, welches die Methode aufruft
 - einfacher Funktionsaufruf
-  - this = undefined
+  - strict mode this = undefined
+  - ohne strict mode global this (window object)
 - in Arrow Functions
   - this = this der Eltern-Funktion (lexical this)
   - deswegen sollte man Methoden nicht als arrow functions anlegen
