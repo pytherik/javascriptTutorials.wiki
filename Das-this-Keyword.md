@@ -17,3 +17,5 @@
   - this = DOM Element zu dem der Handler gehört
 
 **this** zeigt niemals auf die Funktion in der es gebraucht wird und auch   niemals auf das variable environment der Funktion!
+
+![ThisKeyword](https://github.com/pytherik/javascriptTutorials/assets/62411607/08d80f9e-b710-441a-b59b-cea8c022ebdc)
